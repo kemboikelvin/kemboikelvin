@@ -31,6 +31,18 @@ I enjoy turning real-world needs into useful products, from business tools and e
 
 ---
 
+## GitHub activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kemboikelvin&show_icons=true&theme=transparent)
+
+![Contribution Snake](https://raw.githubusercontent.com/kemboikelvin/kemboikelvin/output/github-contribution-grid-snake.svg)
+
+</div>
+
+---
+
 <div align="center">
 
 *Always learning, building, and improving one project at a time.*
