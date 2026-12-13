@@ -2,14 +2,16 @@
 
 # Hi, I'm Kelvin 👋
 
-### Full-stack developer building practical web experiences
+### Full-stack and React Native developer building practical web and mobile experiences
 
-I enjoy turning real-world needs into useful products, from business tools and e-commerce to payments and library systems.
+I enjoy turning real-world needs into useful products, from business tools and e-commerce to mobile apps, AI integrations, and payments.
 
 [![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![React Native](https://img.shields.io/badge/React_Native-18181B?style=flat-square&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
 [![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=5FA04E)](https://nodejs.org/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-18181B?style=flat-square&logo=mongodb&logoColor=47A248)](https://www.mongodb.com/)
+[![PayPal](https://img.shields.io/badge/PayPal-18181B?style=flat-square&logo=paypal&logoColor=00457C)](https://developer.paypal.com/)
 
 </div>
 
@@ -26,7 +28,9 @@ I enjoy turning real-world needs into useful products, from business tools and e
 ## What I work with
 
 **Frontend:** React, JavaScript, Vite, Tailwind CSS  
+**Mobile:** React Native app development  
 **Backend:** Node.js, Express, REST APIs  
+**AI & payments:** AI integration, PayPal, M-Pesa  
 **Data & delivery:** MongoDB, Docker, OpenAPI, GitHub Actions
 
 ---
